@@ -14,6 +14,10 @@
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/aragon/huesca/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/aragon/teruel/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/aragon/zaragoza/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/asturias/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/asturias/asturias/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/illes-balears/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/illes-balears/illes-balears/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/canarias/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/canarias/las-palmas/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/canarias/santa-cruz-de-tenerife/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -42,16 +46,10 @@
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/cataluna/tarragona/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/ceuta/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/ceuta/ceuta/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/melilla/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/melilla/melilla/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/navarra/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/navarra/navarra/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/comunidad-valenciana/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/comunidad-valenciana/alicante/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/comunidad-valenciana/castellon/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/comunidad-valenciana/valencia/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/madrid/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/madrid/madrid/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/extremadura/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/extremadura/badajoz/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/extremadura/caceres/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -60,16 +58,18 @@
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/galicia/lugo/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/galicia/ourense/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/galicia/pontevedra/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/illes-balears/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/illes-balears/illes-balears/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/la-rioja/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/la-rioja/la-rioja/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/madrid/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/madrid/madrid/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/melilla/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/melilla/melilla/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/murcia/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/murcia/murcia/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/navarra/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/navarra/navarra/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/pais-vasco/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/pais-vasco/alava/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/pais-vasco/gipuzkoa/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/pais-vasco/bizkaia/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/asturias/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/asturias/asturias/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/murcia/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://alvaroalonsoorigen-eng.github.io/puentes-espana/murcia/murcia/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
